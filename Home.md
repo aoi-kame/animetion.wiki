@@ -26,4 +26,7 @@ ElementUI用のSCSS変数を上書きするかどうか確認されるのでyと
 yarn serveで初期画面に「el-button」が表示されていたらインストール完了。
 
 
+### Lottieのインストール
+
+yarn add vue-lottie
 
